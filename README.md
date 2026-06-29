@@ -61,6 +61,4 @@ Active frontend website project. The repository already includes the rebuilt Nex
 
 ## Developer Credit
 
-Prepared by Nexol Tech Solutions.
-
 - GitHub: [syed-daniyalH](https://github.com/syed-daniyalH)
